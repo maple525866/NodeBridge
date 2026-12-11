@@ -1,11 +1,8 @@
-# NodeBridge — 让 Gemini 网页端安全操作你的本地电脑
+# NodeBridge — 让远程Agent安全操作你的本地电脑
 
 > **Cloud AI provides intelligence. Local Agent provides execution. The user owns the permissions.**
 
-NodeBridge 是基于 Go 1.24 与官方 MCP Go SDK 构建的跨平台、本地优先、模型无关的 **Local Agent Daemon**。它通过 **Cloudflare Tunnel（或自有 HTTPS 反代）+ 标准远程 MCP（Streamable HTTP）+ 内置 OAuth 2.1**，让你把本机授权目录的代码仓库、Git 与终端能力安全接入 **Gemini 网页端**（同时兼容 ChatGPT Web、Claude Web 及本地 MCP 客户端），并且所有写入与高风险命令都必须经过本机实时人工审批。
-
-> **当前项目范围说明**  
-> 本项目已完成单机本地安全执行与远程云端 MCP 接入闭环（阶段一 + 阶段二），**当前聚焦稳定易用的单机远程接入体验，暂不推进阶段三**（暂不包含多设备中心 Relay 与桌面截图/键鼠自动化）。
+NodeBridge 是基于 Go 1.24 与官方 MCP Go SDK 构建的跨平台、本地优先、模型无关的 **Local Agent Daemon**。它通过 **Cloudflare Tunnel（或自有 HTTPS 反代）+ 标准远程 MCP（Streamable HTTP）+ 内置 OAuth 2.1**，让你把本机授权目录的代码仓库、Git 与终端能力安全接入 **远程Agent**（同时兼容 Gemini web、ChatGPT Web、Claude Web、Muse 及本地 MCP 客户端等Agent），并且所有写入与高风险命令都必须经过本机实时人工审批。
 
 ---
 
