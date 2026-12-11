@@ -357,3 +357,6 @@ GOOS=darwin GOARCH=arm64 go build ./...
 - 云端网页端接入详细指南：[docs/cloud-client-setup.md](./docs/cloud-client-setup.md)
 - 阶段一实施计划：[docs/stage1-implementation-plan.md](./docs/stage1-implementation-plan.md)
 - 阶段二实施计划：[docs/stage2-implementation-plan.md](./docs/stage2-implementation-plan.md)
+
+## 九、许可证
+Apache License 2.0
